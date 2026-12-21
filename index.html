@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Continue to Telegram</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; min-height: 100vh;
+      display: grid; place-items: center; background: #f2f5f8; color: #17212b; }
+    main { width: min(88%, 420px); background: white; padding: 26px;
+      border-radius: 16px; box-shadow: 0 5px 24px #0001; text-align: center; }
+    h2 { margin-top: 0; }
+    p { line-height: 1.5; color: #52606d; }
+    a { display: inline-block; margin-top: 12px; padding: 13px 20px;
+      border-radius: 10px; background: #229ed9; color: white;
+      text-decoration: none; font-weight: bold; }
+    small { display: block; margin-top: 18px; color: #78838d; }
+  </style>
+</head>
+<body>
+  <main>
+    <h2>Opening Telegram…</h2>
+    <p>Your message is being prepared. If Telegram does not open automatically,
+       tap the button below.</p>
+    <a id="open" href="#">Continue to Telegram</a>
+    <small>You can review the message before sending it.</small>
+  </main>
+  <script>
+    const username = "Walledb23a";
+    const messages = ["Hi! Can I see the menu and payment options?", "Hello! I'd like to order. What's on the menu and how can I pay?", "Hi, I'm interested. Please send the menu and payment methods.", "Hello! Could you share your menu and payment options?", "Hi! I'm ready to buy. Please send the menu and payment details.", "Hello, I'd like to make a purchase. Can you send me the menu?", "Hi there! What's available, and how can I pay?", "Hello! I'd like to order now. Please share the menu."];
+    const message = messages[Math.floor(Math.random() * messages.length)];
+    const link = "https://t.me/" + username + "?text=" + encodeURIComponent(message);
+    document.getElementById("open").href = link;
+    window.location.replace(link);
+  </script>
+</body>
+</html>
